@@ -68,6 +68,7 @@ Five aspirant peers were identified using a **similarity score model** (Euclidea
 
 ## 📂 Repository Structure
 
+``` text 
 tu-data-analytics-competition-2025/
 │
 ├── data/ # Dataset
@@ -82,23 +83,24 @@ tu-data-analytics-competition-2025/
 │
 ├── requirements.txt # Python dependencies
 └── README.md # Project overview
+```
 
 ---
 
 ## ⚙️ Installation & Usage
 
 1. Clone the repository:
-   '''bash
+   ```bash
    git clone https://github.com/<your-username>/towson-peer-analysis.git
    cd towson-peer-analysis
-   '''
+   ```
 
 2. Install dependencies:
-    '''bash
+    ```bash
     pip install -r requirements.txt
-    '''
+    ```
 
 3. Run the Jupyter notebook:
-    '''bash
+    ```bash
     jupyter notebook notebooks/analysis.ipynb
-    '''
+    ```
